@@ -1,0 +1,30 @@
+.con{
+    
+    height: 200px;
+    width: 300px;
+    border: 2px solid white;
+      position: absolute;
+  top: 40%;
+  left: 40%;
+}
+body{
+    background-color: black;
+}
+.A{
+    float: left;
+height: 200px;
+width: 100px;
+background-color: #00a650;
+}
+.B{
+    float: left;
+height: 200px;
+width: 100px;
+background-color: white;
+}
+.C{
+    float: left;
+height: 200px;
+width: 100px;
+background-color: rgb(221, 45, 45);
+}
